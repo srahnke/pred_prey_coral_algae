@@ -1,0 +1,33 @@
+coupling_label,pathway_label,variable_label,10% threshold,25% threshold,50% threshold
+Coral-habitat formulation,All effects,Coral cover,2015,2019,2036
+Coral-habitat formulation,All effects,Herbivore biomass,2029,2032,Not reached
+Coral-habitat formulation,All effects,Macroalgal cover,2017,,2019
+Coral-habitat formulation,All effects,Predator biomass,2036,2047,2070
+Coral-habitat formulation,Conversion efficiency,Coral cover,Not reached,Not reached,Not reached
+Coral-habitat formulation,Conversion efficiency,Herbivore biomass,2037,Not reached,Not reached
+Coral-habitat formulation,Conversion efficiency,Macroalgal cover,2018,,Not reached
+Coral-habitat formulation,Conversion efficiency,Predator biomass,2038,2068,Not reached
+Coral-habitat formulation,Coral growth,Coral cover,2015,2019,2041
+Coral-habitat formulation,Coral growth,Herbivore biomass,2030,2034,Not reached
+Coral-habitat formulation,Coral growth,Macroalgal cover,2017,,2020
+Coral-habitat formulation,Coral growth,Predator biomass,2044,2059,Not reached
+Coral-habitat formulation,Fish mortality,Coral cover,Not reached,Not reached,Not reached
+Coral-habitat formulation,Fish mortality,Herbivore biomass,Not reached,Not reached,Not reached
+Coral-habitat formulation,Fish mortality,Macroalgal cover,2090,,Not reached
+Coral-habitat formulation,Fish mortality,Predator biomass,Not reached,Not reached,Not reached
+Resource-only formulation,All effects,Coral cover,2015,2019,2072
+Resource-only formulation,All effects,Herbivore biomass,Not reached,Not reached,Not reached
+Resource-only formulation,All effects,Macroalgal cover,2017,,2019
+Resource-only formulation,All effects,Predator biomass,Not reached,Not reached,Not reached
+Resource-only formulation,Conversion efficiency,Coral cover,Not reached,Not reached,Not reached
+Resource-only formulation,Conversion efficiency,Herbivore biomass,Not reached,Not reached,Not reached
+Resource-only formulation,Conversion efficiency,Macroalgal cover,2017,,2040
+Resource-only formulation,Conversion efficiency,Predator biomass,2056,Not reached,Not reached
+Resource-only formulation,Coral growth,Coral cover,2015,2024,2049
+Resource-only formulation,Coral growth,Herbivore biomass,Not reached,Not reached,Not reached
+Resource-only formulation,Coral growth,Macroalgal cover,2017,,Not reached
+Resource-only formulation,Coral growth,Predator biomass,Not reached,Not reached,Not reached
+Resource-only formulation,Fish mortality,Coral cover,Not reached,Not reached,Not reached
+Resource-only formulation,Fish mortality,Herbivore biomass,2024,Not reached,Not reached
+Resource-only formulation,Fish mortality,Macroalgal cover,2033,,Not reached
+Resource-only formulation,Fish mortality,Predator biomass,Not reached,Not reached,Not reached
